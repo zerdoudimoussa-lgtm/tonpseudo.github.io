@@ -11,7 +11,7 @@
 </head>
 <body>
   <h1>Zerdoudi Moussa</h1>
-  <p>STOCK MANAGER </p>
+  <p>Supply chain and Stock Managment  </p>
 
   <h2>Compétences</h2>
   <ul>

@@ -1,27 +1,33 @@
-# zerdoudimoussa.github.io            
-  <h1> Zerdoudi Moussa </h1>
-  <p> Supply chain and Stock Management  </p>
+# zerdoudimoussa.github.io            R
+  <h1>Zerdoudi Moussa</h1>
+  <p>Supply chain and Stock Management</p>
 
-  <h1> Diplome </h1> 
+  <h1>Diplome</h1> 
   <ul>
-    <li> 1 </li>TS in Hospitality and Tourisme speciality    <li> Reception
-    <li> 2 </li> Diplome in Hospitality and Tourisme speciality F&b Hotel Managment
+    <li>TS in Hospitality and Tourisme speciality Reception</li>
+    <li>Diplome in Hospitality and Tourisme speciality F&b Hotel Managment</li> 
   </ul>
   <h2>Certificate</h2>
-    <li> 1 </li> Mastering Supervision Skills and Strategies for Effective Leadership 
-    <li> 2 </li> Diploma in Supply Chain Management 
+    <li>Mastering Supervision Skills and Strategies for Effective Leadership</li>  
+    <li> Diploma in Supply Chain Management</li> 
  
-  <h3> Skills </h3>
+  <h3>Skills</h3>
     <ul>
-    <li> 1 </li> Technical and stock controle
-    <li> 2 </li> Warehouse Reorganization and Layout    
-    <li> 3 </li> Sops and Compliance Enforcement
-           
+    <li>Technical and stock controle</li> 
+    <li>Warehouse Reorganization and Layout</li>     
+    <li>Sops and Compliance Enforcement</li>
+    <li>Receiving Storage and Dispatch</li>
+    <li>Attention To Detail and Rigor</li>
+    <li>Performance and lose Tracking</li>
+    <li>Office and Inventory Systems</li>
+    <li>Firmness and Accountability</li>
+    <li>Problem Solving</li>
+    <li>Cross Department coordination</li>
+    <li>Integrity and reliability</li>
 
   <h4>Projets</h4>
     <ul>
-    >Warehouse Restructuring & Operational Turnaround
-  <p>
+    <P>Warehouse Restructuring & Operational Turnaround</p>
 ​Complete Overhaul: Rebuilt and reorganized warehouse operations from the ground up to maximize efficiency and workflow.
 ​Strict Governance: Established and enforced strict standard operating procedures (SOPs) and compliance rules across all daily activities.
 ​Full Documentation: Implemented a mandatory paperwork and tracking system for every single transaction (receiving, storing, and dispatching) to ensure 100% accountability.

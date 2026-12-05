@@ -1,15 +1,4 @@
-# zerdoudimoussa.github.io
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mon portfolio</ZERDOUDI Moussa>
-  <style>
-    body { font-family: sans-serif; max-width: 700px; margin: auto; padding: 20px; line-height: 1.6; }
-  </style>
-</head>
-<body>
+# zerdoudimoussa.github.io            
   <h1>Zerdoudi Moussa</h1>
   <p>Supply chain and Stock Management  </p>
 

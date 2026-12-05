@@ -2,6 +2,9 @@
   <h1>Zerdoudi Moussa</h1>
   <p>Supply chain and Stock Management</p>
 
+  <h0>Profile</h0>
+  <ul>Results-driven Warehouse & Inventory Specialist with 6+ years of hands-on experience managing, restructuring, and optimizing warehouse operations from the ground up. Proven track record of enforcing strict SOPs, implementing end-to-end transaction documentation, and utilizing ERP systems to drive full inventory traceability and reduce operational losses by 20%. Adept at combining disciplined stock controls, routine audits, and cross-department coordination to maximize accuracy and workflow efficiency.</ul>
+
   <h1>Diplome</h1> 
   <ul>
     <li>TS in Hospitality and Tourisme speciality Reception</li>
@@ -24,6 +27,7 @@
     <li>Problem Solving</li>
     <li>Cross Department coordination</li>
     <li>Integrity and reliability</li>
+    <li>ERP Systems</li>
 
   <h4>Projets</h4>
     <ul>

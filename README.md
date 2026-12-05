@@ -35,3 +35,9 @@
 
   <h2>Contact</h2>
   <p>zerdoudimoussa@gmailcom
+  <p>0553-79-25-22
+  <p>https://zerdoudimoussq.my.canva.site/</p>
+  <p>www.linkedin.com/in/zerdoudi-moussa-51a43b314</p>
+  <p>https://www.facebook.com/share/1NYRWCTLpn/</p>
+  <p>https://www.instagram.com/mou_ssa_z_?avpt=azF5M3dtYWJvNTh0</p>
+  

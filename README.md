@@ -10,8 +10,8 @@
   </style>
 </head>
 <body>
-  <h1>Prénom Nom</h1>
-  <p>Mon métier ou domaine, et ce que je recherche.</p>
+  <h1>Zerdoudi Moussa</h1>
+  <p>STOCK MANAGER </p>
 
   <h2>Compétences</h2>
   <ul>

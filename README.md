@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mon portfolio</title>zerdoudimoussa 
+  <title>Mon portfolio</ZERDOUDI Moussa>
   <style>
     body { font-family: sans-serif; max-width: 700px; margin: auto; padding: 20px; line-height: 1.6; }
   </style>

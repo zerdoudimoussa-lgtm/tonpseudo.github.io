@@ -11,21 +11,23 @@
 </head>
 <body>
   <h1>Zerdoudi Moussa</h1>
-  <p>Supply chain and Stock Managment  </p>
+  <p>Supply chain and Stock Management  </p>
 
-  <h2>Compétences</h2>
+  <h2>Compétences</h2> 
   <ul>
-    <li>Compétence 1</li>
-    <li>Compétence 2</li>
+    <li>Compétence 1</li>TS in Hospitality and Tourisme speciality Reception
+    <li>Compétence 2</li> Diplome in Hospitality and Tourisme speciality F&b Hotel Managment
   </ul>
 
   <h2>Projets</h2>
-  <h3>Nom du projet</h3>
-  <p>Le problème, ce que j'ai fait, le résultat.</p>
+  <h3>Warehouse Restructuring & Operational Turnaround</h3>
+  <p>
+​Complete Overhaul: Rebuilt and reorganized warehouse operations from the ground up to maximize efficiency and workflow.
+​Strict Governance: Established and enforced strict standard operating procedures (SOPs) and compliance rules across all daily activities.
+​Full Documentation: Implemented a mandatory paperwork and tracking system for every single transaction (receiving, storing, and dispatching) to ensure 100% accountability.
+​Financial Impact (Loss Reduction): Successfully reduced operational losses and shrinkage by 20% through tighter controls and accurate inventory tracking..</p>
 
   <h2>Contact</h2>
-  <p>mon.email@exemple.com</p>
-</body>
-</html>
+  <p>zerdoudimoussa@gmailcom
 
 
